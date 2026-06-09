@@ -1,5 +1,3 @@
-import type { NextConfig } from "next";
-
 /**
  * ──────────────────────────────────────────────────────────
  *  SINGLE SOURCE OF TRUTH for the deploy sub-route.
@@ -8,7 +6,8 @@ import type { NextConfig } from "next";
  */
 const DEPLOY_SUB_ROUTE = "/signal-in-the-noise";
 
-const nextConfig: NextConfig = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   output: "export",
   basePath: DEPLOY_SUB_ROUTE,
   assetPrefix: DEPLOY_SUB_ROUTE,
