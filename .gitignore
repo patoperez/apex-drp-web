@@ -39,3 +39,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI agent files
+CLAUDE.md
+.claude.json
+.claude/
+AGENTS.md
+.cursorrules
+.cursor/
+.github/copilot-instructions.md
+.copilot/
+.gemini/
+.antigravityignore
+.aider*
+.codeium/
+.windsurf/
+.bolt/
+.v0/
