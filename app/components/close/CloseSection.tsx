@@ -107,7 +107,7 @@ export function CloseSection() {
           transition={{ duration: 0.5, delay: 0.2 }}
         >
           <a
-            href="https://github.com"
+            href="https://github.com/patoperez/apex-drp-control-tower"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-lg bg-text-hi-light px-6 py-3 text-sm font-semibold text-bg-light shadow-md hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5"
